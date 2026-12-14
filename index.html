@@ -3,8 +3,36 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Zayed Humayun is a lecturer at BRAC University seeking PhD opportunities in quantum computing and theoretical computer science, with a focus on quantum learning theory.">
   <title>Zayed Humayun</title>
+  <meta name="description" content="Zayed Humayun is a lecturer at BRAC University seeking PhD opportunities in quantum computing, with interests in quantum error correction, quantum compilers and architecture, and quantum learning.">
+  <link rel="canonical" href="https://zayed-humayun.github.io/">
+  <link rel="icon" href="favicon.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Zayed Humayun">
+  <meta property="og:description" content="Lecturer at BRAC University seeking PhD opportunities in quantum error correction, quantum compilers and architecture, and quantum learning.">
+  <meta property="og:url" content="https://zayed-humayun.github.io/">
+  <meta property="og:image" content="https://zayed-humayun.github.io/assets/zayed-humayun.jpg">
+  <meta name="twitter:card" content="summary">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Zayed Humayun",
+    "jobTitle": "Lecturer",
+    "affiliation": {"@type": "CollegeOrUniversity", "name": "BRAC University"},
+    "url": "https://zayed-humayun.github.io/",
+    "image": "https://zayed-humayun.github.io/assets/zayed-humayun.jpg",
+    "email": "mailto:zayed.humayun@bracu.ac.bd",
+    "sameAs": [
+      "https://scholar.google.com/citations?user=GrWvAhcAAAAJ",
+      "https://github.com/zayed-humayun",
+      "https://dblp.org/pid/347/8978.html"
+    ]
+  }
+  </script>
+  <link rel="preload" href="assets/fonts/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -15,29 +43,64 @@
       </a>
       <h1>Zayed Humayun</h1>
       <p class="position">Lecturer, BRAC University</p>
-      <p class="contact"><a href="mailto:zayed.humayun@bracu.ac.bd">zayed.humayun@bracu.ac.bd</a></p>
-      <p><strong>I’m looking for PhD opportunities</strong> in quantum computing and theoretical computer science, with a particular interest in quantum learning theory.</p>
-      <p>I teach in the Department of Computer Science and Engineering at <a href="https://www.bracu.ac.bd/about/people/zayed-humayun">BRAC University</a> in Dhaka, where I’m also pursuing my MSc. My research asks how many copies of an unknown quantum state we need to reconstruct it when we measure each qubit separately.</p>
-      <p>I completed my BSc at BRAC University in 2023. I’ve also written machine learning lessons for JetBrains Academy.</p>
+      <p class="areas"><span class="item">Quantum error correction</span><span class="sep" aria-hidden="true">·</span> <span class="item">Quantum compilers and architecture</span><span class="sep" aria-hidden="true">·</span> <span class="item">Quantum learning</span></p>
+      <p class="contact"><a href="mailto:zayed.humayun@bracu.ac.bd">zayed.humayun@bracu.ac.bd</a> <span aria-hidden="true">·</span> Dhaka, Bangladesh</p>
+      <p><strong>I’m looking for PhD opportunities</strong> in quantum computing, especially quantum error correction, quantum compilers and architecture, and quantum learning.</p>
+      <p>I teach in the Department of Computer Science and Engineering at <a href="https://www.bracu.ac.bd/about/people/zayed-humayun">BRAC University</a> in Dhaka, where I’ll complete my MSc in Spring&nbsp;2027; only the thesis defense remains. My background is in compilers and operating systems, the layers that make hardware reliable to program, and I want to build these layers for quantum computers. That means designing codes, syndrome circuits, and decoders together, and finding out what a device actually does from limited measurements.</p>
+      <p>I completed my BSc at BRAC University in 2023. I’ve also written lessons on machine learning, operating systems, and cybersecurity for JetBrains Academy.</p>
       <nav class="profile-links" aria-label="Academic profiles">
-        <a href="assets/zayed-humayun-cv.pdf">Curriculum vitae <span class="format">(PDF)</span></a>
-        <span aria-hidden="true">·</span>
-        <a href="https://github.com/zayed-humayun">GitHub</a>
-        <span aria-hidden="true">·</span>
-        <a href="https://dblp.org/pid/347/8978.html">DBLP</a>
+        <a class="cv-link" href="assets/zayed-humayun-cv.pdf">Curriculum vitae <span class="format">(PDF)</span></a>
+        <span class="pl"><span class="sep" aria-hidden="true">·</span><a href="https://scholar.google.com/citations?user=GrWvAhcAAAAJ">Google Scholar</a></span>
+        <span class="pl"><span class="sep" aria-hidden="true">·</span><a href="https://github.com/zayed-humayun">GitHub</a></span>
+        <span class="pl"><span class="sep" aria-hidden="true">·</span><a href="https://dblp.org/pid/347/8978.html">DBLP</a></span>
       </nav>
     </header>
 
     <section aria-labelledby="research">
-      <h2 id="research">Quantum research</h2>
-      <ul>
-        <li>
-          <a href="papers/sparse-pauli-tomography.pdf"><cite>Learning Sparse Pure States with Single-Qubit Pauli Measurements</cite> <span class="format">(PDF)</span></a><br>
-          MSc thesis in progress. I use single-qubit Pauli measurements to find the basis states with nonzero amplitudes and recover their relative phases. <a href="sparse-states.html">A two-qubit example</a>.
+      <h2 id="research">Research</h2>
+      <ul class="cards">
+        <li class="card">
+          <a class="thumb" href="sparse-states.html" aria-label="A two-qubit example of learning a sparse state">
+            <svg viewBox="0 0 250 200" role="img" aria-labelledby="fig1-title">
+              <title id="fig1-title">Measuring both qubits in Z gives 00 or 11 for both states; measuring both in X gives outcomes that agree for the plus state and disagree for the minus state</title>
+              <g font-family="'Source Sans 3', Calibri, Arial, sans-serif" fill="#171914" text-anchor="middle">
+                <text x="102" y="26" font-size="17">|00⟩ + |11⟩</text>
+                <text x="196" y="26" font-size="17">|00⟩ − |11⟩</text>
+                <text x="24" y="74" font-size="18" font-weight="600" fill="#55594e">Z</text>
+                <text x="24" y="138" font-size="18" font-weight="600" fill="#55594e">X</text>
+                <rect x="58" y="44" width="88" height="44" rx="7" fill="#f1f2ec"/>
+                <rect x="152" y="44" width="88" height="44" rx="7" fill="#f1f2ec"/>
+                <text x="102" y="72" font-size="16">00 or 11</text>
+                <text x="196" y="72" font-size="16">00 or 11</text>
+                <rect x="58" y="108" width="88" height="44" rx="7" fill="#e3ecd6"/>
+                <rect x="152" y="108" width="88" height="44" rx="7" fill="#f6e2d3"/>
+                <text x="102" y="136" font-size="16">agree</text>
+                <text x="196" y="136" font-size="16">disagree</text>
+                <text x="125" y="186" font-size="14.5" fill="#55594e">Z finds the strings, X the sign</text>
+              </g>
+            </svg>
+          </a>
+          <div>
+            <cite class="title">Learning Sparse Pure States with Single-Qubit Pauli Measurements</cite>
+            <p class="meta">MSc thesis, supervised by Muhammad Nur Yanhaona · manuscript in preparation</p>
+            <p>An algorithm that learns a quantum state with few nonzero amplitudes from as few copies as possible, measuring each qubit on its own. It finds the occupied basis states and then recovers their relative phases. <a href="sparse-states.html">A two-qubit example</a>.</p>
+          </div>
         </li>
-        <li>
-          <a href="papers/adaptive-forest.pdf"><cite>Adaptive Learning of Forest Graph States</cite> <span class="format">(PDF)</span></a><br>
-          MSc Network Science course project. I studied whether choosing each measurement using earlier outcomes can reduce the number of copies needed to recover the edges of an unknown forest.
+        <li class="card">
+          <div class="thumb"><img src="assets/figures/network-topology.png" width="654" height="720" loading="lazy" alt="Two 64-vertex trees. In A, the bridge e joins the two hubs. In B, it joins two vertices of degree two."></div>
+          <div>
+            <cite class="title">The Role of Network Topology in Adaptive and Non-Adaptive Learning of Quantum Graph States</cite>
+            <p class="meta">MSc Network Science course project · being extended into a paper</p>
+            <p>Two trees with the same degrees differ only in where the bridge between their halves sits. When it joins the two hubs, a fixed measurement plan usually misses it and recovers only 55% of the paths, while an adaptive plan almost always finds it and recovers over 99%.</p>
+          </div>
+        </li>
+        <li class="card">
+          <a class="thumb" href="https://github.com/zayed-humayun/Decoder-Aware-Syndrome-Circuit-Scheduling"><img src="assets/figures/decoder-rescue.png" width="1000" height="746" loading="lazy" alt="Bar chart of mistakes per 10,000 tests with no time limit. Adding the rescue step cuts them from 162 to 155 on the 72-qubit code, from 34 to 12 on the 144-qubit code and from 58 to 0 on the 288-qubit code. BP+OSD and IBM's Relay-BP are shown for comparison."></a>
+          <div>
+            <a href="https://github.com/zayed-humayun/Decoder-Aware-Syndrome-Circuit-Scheduling">Decoder-Aware Syndrome Circuit Scheduling</a> <span class="format">(GitHub)</span>
+            <p class="meta">2026 · being extended into a research paper</p>
+            <p>A decoder for IBM’s bivariate bicycle codes, in Python and for RISC-V vector processors. A rescue step reuses work the decoder would otherwise throw away, and helps more as the code grows: on the 288-qubit code, failures fell from 46 to&nbsp;0.</p>
+          </div>
         </li>
       </ul>
     </section>
@@ -47,19 +110,54 @@
       <ul>
         <li>
           <a href="https://arxiv.org/abs/2305.10468"><cite>CHNNet: An Artificial Neural Network With Connected Hidden Neurons</cite> <span class="format">(arXiv)</span></a><br>
-          With Rafiad Sadat Shahir, Mashrufa Akter Tamim, Shouri Saha, Md. Golam Rabiul Alam, and Abu Mohammad Khan.
+          Rafiad Sadat Shahir, <strong>Zayed Humayun</strong>, Mashrufa Akter Tamim, Shouri Saha, Md.&nbsp;Golam Rabiul Alam, and Abu&nbsp;Mohammad&nbsp;Khan
+          <p class="abstract">CHNNet connects neurons within the same hidden layer, so a CHNNet layer has more parameters than a standard layer of the same size. We compared it with standard networks in two ways. In both, CHNNet converged faster (its training loss fell faster) and reached higher test accuracy:</p>
+          <ul class="results">
+            <li>Same layer sizes, so CHNNet has more parameters: 98.6% against 98.4% for an MLP on MNIST (3.7M against 1.7M parameters), and 79.4% against 71.2% for a CNN on CIFAR-10 (4.4M against 3.3M).</li>
+            <li>Equal parameters, with the standard networks widened to match: 98.7% against 98.5% on MNIST (3.7M each), and 77.5% against 74.5% on CIFAR-10 (4.4M against 4.5M for the CNN).</li>
+          </ul>
+          <p class="abstract">The equal-parameter results suggest that the gain comes from the connections within a layer, not from the extra parameters.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="projects">
+      <h2 id="projects">Other projects</h2>
+      <ul>
+        <li>
+          <a href="https://github.com/zayed-humayun/surface-code-readout-scheduling">Surface-Code Readout Scheduling</a> <span class="term">(2026)</span><br>
+          SystemVerilog controllers for surface-code readout and reset, where reordering measurements let one feedback unit meet a deadline that originally needed two.
+        </li>
+        <li>
+          <a href="https://github.com/zayed-humayun/simuq-shared-control-placement">Shared-Control Qubit Placement for SimuQ</a> <span class="term">(2026)</span><br>
+          A compiler check that rejects qubit placements with conflicting control settings, cutting solver calls from 626 to 14 on a six-qubit ring.
+        </li>
+        <li>
+          <a href="https://github.com/zayed-humayun/xv6-riscv-kernel">xv6 RISC-V Kernel Extensions</a> <span class="term">(2023)</span><br>
+          Copy-on-write fork, lottery and multilevel feedback queue schedulers, and six new system calls for MIT’s xv6 teaching kernel.
+        </li>
+        <li>
+          <a href="https://github.com/zayed-humayun/rill-x64">Rill: Python to x86-64 Compiler</a> <span class="term">(2022)</span><br>
+          A compiler from a statically typed subset of Python to x86-64 assembly.
         </li>
       </ul>
     </section>
 
     <section aria-labelledby="teaching">
       <h2 id="teaching">Teaching at BRAC University</h2>
+      <h3 class="course-group">Currently teaching</h3>
       <ul class="courses">
-        <li><a href="https://cse.bracu.ac.bd/course/view/CSE331">CSE331 · Automata and Computability</a> <span class="term">(Fall 2026)</span></li>
+        <li><a href="https://cse.bracu.ac.bd/course/view/CSE331">CSE331 · Automata and Computability</a></li>
         <li><a href="https://cse.bracu.ac.bd/course/view/CSE321">CSE321 · Operating Systems</a></li>
+      </ul>
+      <h3 class="course-group">Also taught</h3>
+      <ul class="courses">
         <li><a href="https://cse.bracu.ac.bd/course/view/CSE221">CSE221 · Algorithm Analysis &amp; Design</a></li>
+        <li><a href="https://cse.bracu.ac.bd/course/view/CSE230">CSE230 · Discrete Mathematics</a></li>
       </ul>
     </section>
+
+    <footer class="site-footer">Last updated December 2026</footer>
   </main>
 </body>
 </html>
